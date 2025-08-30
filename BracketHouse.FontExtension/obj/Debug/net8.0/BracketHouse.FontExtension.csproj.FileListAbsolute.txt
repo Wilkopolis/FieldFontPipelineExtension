@@ -1,0 +1,13 @@
+C:\Users\wilko\OneDrive\Desktop\Death&Tactics\BracketHouse.FontExtension\bin\Debug\net8.0\BracketHouse.FontExtension.deps.json
+C:\Users\wilko\OneDrive\Desktop\Death&Tactics\BracketHouse.FontExtension\bin\Debug\net8.0\BracketHouse.FontExtension.dll
+C:\Users\wilko\OneDrive\Desktop\Death&Tactics\BracketHouse.FontExtension\bin\Debug\net8.0\BracketHouse.FontExtension.pdb
+C:\Users\wilko\OneDrive\Desktop\Death&Tactics\BracketHouse.FontExtension\obj\Debug\net8.0\BracketHouse.FontExtension.csproj.AssemblyReference.cache
+C:\Users\wilko\OneDrive\Desktop\Death&Tactics\BracketHouse.FontExtension\obj\Debug\net8.0\BracketHouse.FontExtension.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\wilko\OneDrive\Desktop\Death&Tactics\BracketHouse.FontExtension\obj\Debug\net8.0\BracketHouse.FontExtension.AssemblyInfoInputs.cache
+C:\Users\wilko\OneDrive\Desktop\Death&Tactics\BracketHouse.FontExtension\obj\Debug\net8.0\BracketHouse.FontExtension.AssemblyInfo.cs
+C:\Users\wilko\OneDrive\Desktop\Death&Tactics\BracketHouse.FontExtension\obj\Debug\net8.0\BracketHouse.FontExtension.csproj.CoreCompileInputs.cache
+C:\Users\wilko\OneDrive\Desktop\Death&Tactics\BracketHouse.FontExtension\obj\Debug\net8.0\BracketHouse.FontExtension.sourcelink.json
+C:\Users\wilko\OneDrive\Desktop\Death&Tactics\BracketHouse.FontExtension\obj\Debug\net8.0\BracketHouse.FontExtension.dll
+C:\Users\wilko\OneDrive\Desktop\Death&Tactics\BracketHouse.FontExtension\obj\Debug\net8.0\refint\BracketHouse.FontExtension.dll
+C:\Users\wilko\OneDrive\Desktop\Death&Tactics\BracketHouse.FontExtension\obj\Debug\net8.0\BracketHouse.FontExtension.pdb
+C:\Users\wilko\OneDrive\Desktop\Death&Tactics\BracketHouse.FontExtension\obj\Debug\net8.0\ref\BracketHouse.FontExtension.dll

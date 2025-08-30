@@ -1,0 +1,13 @@
+C:\Users\wilko\OneDrive\Desktop\Death&Tactics\TestExtension\bin\Debug\net8.0\TestExtension.deps.json
+C:\Users\wilko\OneDrive\Desktop\Death&Tactics\TestExtension\bin\Debug\net8.0\TestExtension.dll
+C:\Users\wilko\OneDrive\Desktop\Death&Tactics\TestExtension\bin\Debug\net8.0\TestExtension.pdb
+C:\Users\wilko\OneDrive\Desktop\Death&Tactics\TestExtension\obj\Debug\net8.0\TestExtension.csproj.AssemblyReference.cache
+C:\Users\wilko\OneDrive\Desktop\Death&Tactics\TestExtension\obj\Debug\net8.0\TestExtension.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\wilko\OneDrive\Desktop\Death&Tactics\TestExtension\obj\Debug\net8.0\TestExtension.AssemblyInfoInputs.cache
+C:\Users\wilko\OneDrive\Desktop\Death&Tactics\TestExtension\obj\Debug\net8.0\TestExtension.AssemblyInfo.cs
+C:\Users\wilko\OneDrive\Desktop\Death&Tactics\TestExtension\obj\Debug\net8.0\TestExtension.csproj.CoreCompileInputs.cache
+C:\Users\wilko\OneDrive\Desktop\Death&Tactics\TestExtension\obj\Debug\net8.0\TestExtension.sourcelink.json
+C:\Users\wilko\OneDrive\Desktop\Death&Tactics\TestExtension\obj\Debug\net8.0\TestExtension.dll
+C:\Users\wilko\OneDrive\Desktop\Death&Tactics\TestExtension\obj\Debug\net8.0\refint\TestExtension.dll
+C:\Users\wilko\OneDrive\Desktop\Death&Tactics\TestExtension\obj\Debug\net8.0\TestExtension.pdb
+C:\Users\wilko\OneDrive\Desktop\Death&Tactics\TestExtension\obj\Debug\net8.0\ref\TestExtension.dll
